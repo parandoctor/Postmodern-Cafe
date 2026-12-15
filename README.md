@@ -27,6 +27,22 @@
 
 ---
 
+## 界面预览
+
+<p align="center">
+  <img src="public/images/preview-home.png" alt="后现代咖啡馆首页" width="100%" />
+  <br />
+  <sub>首页 · 把记录，放在安静的地方。</sub>
+</p>
+
+<p align="center">
+  <img src="public/images/preview-dashboard.png" alt="登录后的空间图" width="100%" />
+  <br />
+  <sub>登录后的空间图 · 笔记管理、美学空间与实用工具。</sub>
+</p>
+
+---
+
 ## 核心功能
 
 | 模块 | 能力 |
